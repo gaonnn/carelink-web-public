@@ -1,0 +1,6 @@
+# These workers validate one-time job tickets via a service-only RPC.
+[functions.carelink-mobile-push]
+verify_jwt = false
+
+[functions.carelink-timer]
+verify_jwt = false

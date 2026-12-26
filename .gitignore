@@ -32,3 +32,22 @@ coverage/
 *.csv
 *.pem
 *.key
+
+# Local BLE captures, credentials, environments and service tooling
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+*.credential.xml
+*.csv.*
+*.db
+*.sqlite*
+*.bin
+*.pcap*
+*.log.*
+*.bak
+python.path
+.temp/
+.branches/
+local-collector/
